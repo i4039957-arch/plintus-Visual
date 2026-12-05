@@ -1,0 +1,53 @@
+{
+  "text.autoconfig.plintusvisuals.title": "Plintus Visuals Settings",
+  "text.autoconfig.plintusvisuals.category.general": "General",
+  "text.autoconfig.plintusvisuals.category.hud": "HUD Elements",
+  "text.autoconfig.plintusvisuals.category.combat": "Combat Visuals",
+  "text.autoconfig.plintusvisuals.category.esp": "ESP & Effects",
+
+  "plintusvisuals.option.enabled": "Enabled",
+  "plintusvisuals.option.enabled.desc": "Master toggle for all mod features",
+
+  "plintusvisuals.option.showAttackIndicator": "Attack Indicator",
+  "plintusvisuals.option.showAttackIndicator.desc": "Shows attack cooldown ring around crosshair",
+  "plintusvisuals.option.showEffectTimers": "Effect Timers",
+  "plintusvisuals.option.showEffectTimers.desc": "Shows remaining duration for active potion effects",
+  "plintusvisuals.option.showDamageIndicators": "Damage Indicators",
+  "plintusvisuals.option.showDamageIndicators.desc": "Floating damage numbers when hitting entities",
+  "plintusvisuals.option.showComboCounter": "Combo Counter",
+  "plintusvisuals.option.showComboCounter.desc": "Tracks consecutive hits within time window",
+  "plintusvisuals.option.showCPS": "CPS Counter",
+  "plintusvisuals.option.showCPS.desc": "Shows clicks per second",
+  "plintusvisuals.option.showFPS": "FPS Counter",
+  "plintusvisuals.option.showFPS.desc": "Shows frames per second",
+  "plintusvisuals.option.showTargetInfo": "Target Info",
+  "plintusvisuals.option.showTargetInfo.desc": "Shows target's name and health above crosshair",
+  "plintusvisuals.option.showItemCooldowns": "Item Cooldowns",
+  "plintusvisuals.option.showItemCooldowns.desc": "Shows item cooldown progress on hotbar",
+  "plintusvisuals.option.showHitFlash": "Hit Flash",
+  "plintusvisuals.option.showHitFlash.desc": "Screen flash effect when hitting enemies",
+  "plintusvisuals.option.showReach": "Reach Display",
+  "plintusvisuals.option.showReach.desc": "Shows distance when hitting an entity",
+
+  "plintusvisuals.option.playerESP": "Player ESP",
+  "plintusvisuals.option.playerESP.desc": "Outlines players through walls",
+  "plintusvisuals.option.hitParticles": "Hit Particles",
+  "plintusvisuals.option.hitParticles.desc": "Critical hit particles on entity attacks",
+
+  "plintusvisuals.option.hitOverlayColor": "Hit Flash Color",
+  "plintusvisuals.option.hitOverlayColor.desc": "Color of the screen flash on hit",
+  "plintusvisuals.option.hitOverlayDuration": "Hit Flash Duration",
+  "plintusvisuals.option.hitOverlayDuration.desc": "How long the hit flash lasts (ms)",
+  "plintusvisuals.option.damageIndicatorScale": "Damage Scale",
+  "plintusvisuals.option.damageIndicatorScale.desc": "Size of floating damage numbers",
+  "plintusvisuals.option.comboTimeout": "Combo Timeout",
+  "plintusvisuals.option.comboTimeout.desc": "Seconds before combo resets",
+
+  "key.category.plintusvisuals": "Plintus Visuals",
+  "key.plintusvisuals.toggleMenu": "Open Settings",
+
+  "plintusvisuals.combo": "Combo: %d",
+  "plintusvisuals.cps": "%d CPS",
+  "plintusvisuals.fps": "%d FPS",
+  "plintusvisuals.reach": "%.2f blocks"
+}

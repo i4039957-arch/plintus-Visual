@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "plintusvisuals",
+  "version": "${version}",
+  "name": "Plintus Visuals",
+  "description": "PVP enhancement mod with configurable visual overlays, damage indicators, player ESP, and hit effects.",
+  "authors": [{ "name": "Plintus" }],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.plintusvisuals.PlintusVisuals"],
+    "client": ["com.plintusvisuals.PlintusVisualsClient"],
+    "modmenu": ["com.plintusvisuals.modmenu.ModMenuIntegration"]
+  },
+  "mixins": ["plintusvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
